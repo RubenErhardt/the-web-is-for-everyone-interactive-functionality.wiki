@@ -14,3 +14,5 @@ De SDG's (Sustainable Development Goals) moeten worden opgeslagen in de database
 We moeten ervoor zorgen dat we specifieke stakeholders kunnen kiezen en aanmaken. Dit is erg belangrijk.
 
 Wat betreft het eindresultaat, moeten we ervoor zorgen dat het totaalbeeld van het project zo duidelijk mogelijk wordt weergegeven.
+
+Michel was erg blij met wat die zag bij mij. Dit motiveert mij ook weer om goed me best te doen voor de volgende sprint. 
